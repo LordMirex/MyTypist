@@ -267,8 +267,8 @@ See `SECURITY.md` for vulnerability reporting.
 
 ## Links
 
-- **Website:** https://mytypist.net (domain owned, deployment pending)
-- **Current Live Site:** https://zenvault.one
+- **Website:** #
+- **Current Live Site:** #
 - **Frontend:** Private repository
 - **Backend:** Private repository
 - **Design Docs:** Private repository (contact maintainers)
