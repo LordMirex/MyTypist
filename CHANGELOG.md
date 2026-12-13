@@ -1,23 +1,36 @@
 # Changelog
 
-All notable changes to MyTypist documentation and releases will be documented here.
+All notable changes to this public repository.
 
-## [Unreleased]
+## 2026-12-13
 
-- Expanded README with complete feature catalog (auth, 2FA, billing, tokens, wallet, signatures, sharing, analytics, admin, blog, FAQ, support, campaigns, referrals, fraud detection, security monitoring, SEO)
-- Added architecture diagram showing full middleware/routes/services stack
-- Added comprehensive security section covering all 15+ security features
-- Updated roadmap with completed Phase 1 and Phase 2 items
-- Expanded tech stack to include Zustand, TanStack Query, Framer Motion, Celery
-- Added design system section with reference to PRODUCT_UI_SYSTEM.md
+### Changed
 
-## [Previous]
+- Rewrote `README.md` for the real product: a document creator for Nigeria, free during
+  the beta, signup in three steps by WhatsApp number.
+- Removed the claims that the product sells monthly plans, tokens or a wallet balance,
+  and the claim that it takes payments. Beta accounts cost nothing.
+- Removed the architecture diagram, the middleware list and the backend feature list. A
+  public page does not describe backend rules.
+- Replaced the roadmap with the real status: web app in beta, offline desktop app
+  planned with no date.
+- Rewrote the security policy and the contributing guide to the house standard.
 
-- Enhanced README with architecture diagram and feature table
-- Added SECURITY.md policy
-- Improved screenshot placeholders
-- Expanded contributing guide
+### Added
 
----
+- `CODE_OF_CONDUCT.md`.
+- `LICENSE`, a proprietary notice.
+- `.github/`: an issue form for a bug, an issue form for a feature, and a pull request
+  template.
+- `docs/beta-readiness.md`, the beta checklist.
 
-*For application changelogs, refer to the private backend and frontend repositories.*
+### Removed
+
+- `TRIAL.md`. Its content moved to `docs/beta-readiness.md`.
+- Three placeholder screenshots that showed screens which do not exist.
+  `assets/screenshots/` stays, empty, for real screenshots later.
+
+## Earlier
+
+- First README with an architecture diagram and a feature table.
+- Added `SECURITY.md` and the contributing guide.
