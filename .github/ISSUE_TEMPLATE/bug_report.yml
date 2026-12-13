@@ -1,0 +1,48 @@
+name: Bug report
+description: Tell us something that does not work
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not report a security problem here. Read SECURITY.md.
+        Do not paste a real person's name, phone number, password or document.
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: The steps, in order.
+      placeholder: |
+        1. Open the site
+        2. Tap Sign up
+        3. Type the number
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: Paste the support code if the error screen showed one.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone or browser
+      placeholder: Android phone, Chrome; or a Windows laptop, Edge
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: A screenshot, if it shows no private data.
+    validations:
+      required: false

@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: Security report
+    about: Do not open a public issue for a security problem. Use a private report.
+    url: https://github.com/LordMirex/MyTypist/security/advisories/new
+  - name: How this repository works
+    about: Read CONTRIBUTING.md before you open an issue.
+    url: https://github.com/LordMirex/MyTypist/blob/main/CONTRIBUTING.md
